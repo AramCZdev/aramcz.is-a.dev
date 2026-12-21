@@ -1,2 +1,2 @@
-# aramczdev.github.io
+# aramcz.is-a.dev
 Just my personal site lol
